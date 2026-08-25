@@ -1,0 +1,1 @@
+export type TimestampLike = unknown;
