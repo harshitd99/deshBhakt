@@ -58,11 +58,17 @@ export function Navbar() {
 
         {/* Desktop actions */}
         <div className="hidden items-center gap-3 md:flex">
-          <Button variant="ghost">Login</Button>
+          <Link href="/login">
+            <Button variant="ghost">
+              Login
+            </Button>
+          </Link>
 
-          <Button>
-            Join DeshBhakt
-          </Button>
+          <Link href="/register">
+            <Button>
+              Join DeshBhakt
+            </Button>
+          </Link>
         </div>
 
         {/* Mobile menu button */}
@@ -109,13 +115,25 @@ export function Navbar() {
             </Link>
 
             <div className="mt-3 flex flex-col gap-2 border-t border-slate-100 pt-4">
-              <Button variant="secondary" className="w-full">
-                Login
-              </Button>
+              <Link
+                href="/login"
+                onClick={() => setMobileMenuOpen(false)}
+                className="w-full"
+              >
+                <Button variant="secondary" className="w-full">
+                  Login
+                </Button>
+              </Link>
 
-              <Button className="w-full">
-                Join DeshBhakt
-              </Button>
+              <Link
+                href="/register"
+                onClick={() => setMobileMenuOpen(false)}
+                className="w-full"
+              >
+                <Button className="w-full">
+                  Join DeshBhakt
+                </Button>
+              </Link>
             </div>
           </nav>
         </div>
